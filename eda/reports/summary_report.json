@@ -1,0 +1,26 @@
+{
+  "row_count": 10000,
+  "column_count": 15,
+  "null_counts": {
+    "RowNumber": 0,
+    "CustomerId": 0,
+    "Surname": 0,
+    "CreditScore": 0,
+    "Geography": 0,
+    "Gender": 0,
+    "Age": 0,
+    "Tenure": 0,
+    "Balance": 0,
+    "NumOfProducts": 0,
+    "HasCrCard": 0,
+    "IsActiveMember": 0,
+    "EstimatedSalary": 0,
+    "Exited": 0,
+    "cleaned_at": 0
+  },
+  "duplicate_customerid_count": 0,
+  "target_distribution": {
+    "0": 0.7963,
+    "1": 0.2037
+  }
+}

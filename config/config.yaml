@@ -1,0 +1,20 @@
+mysql:
+  host: localhost
+  port: 3306
+  user: root
+  password: 08032003
+  database: churn_mlops
+
+data:
+  source_url: "https://raw.githubusercontent.com/sharmaroshan/Churn-Modelling-Dataset/master/Churn_Modelling.csv"
+  target: "Exited"
+
+training:
+  test_size: 0.2
+  random_state: 42
+  model_type: "logistic_regression"
+
+paths:
+  model_dir: "artifacts/models"
+  metrics_dir: "artifacts/metrics"
+  log_file: "logs/pipeline.log"
